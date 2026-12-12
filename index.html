@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#113c99"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="训练计划"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><meta name="version" content="2.3.2"><title>每周训练</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#113c99"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="训练计划"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><meta name="version" content="2.3.3"><title>每周训练</title><style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-synthesis:none;--glass:blur(12px);
  --bg:#edf4ff;--surface:#fff;--surface-strong:#fff;--surface-2:#eef5ff;--line:#dbe7f8;
  --text:#102954;--muted:#506888;--header1:#113c99;--header2:#087ade;
@@ -13,7 +13,7 @@
 
 *{box-sizing:border-box}html{background:var(--bg)}body{margin:0;padding-bottom:calc(94px + env(safe-area-inset-bottom));color:var(--text);background:radial-gradient(circle at top right, rgba(255,255,255,.65), transparent 34%),linear-gradient(180deg,var(--bg),var(--bg))}button,input,select,textarea{font:inherit}button{cursor:pointer;transition:transform .12s ease,box-shadow .16s ease,opacity .16s ease}button:active{transform:scale(.98)}header{background:linear-gradient(135deg,var(--header1),var(--header2));color:#fff;padding:calc(18px + env(safe-area-inset-top)) 18px 18px;box-shadow:0 10px 28px rgba(0,0,0,.08);position:relative;overflow:hidden}header:after{content:'';position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.16);filter:blur(2px)}header h1{font-size:24px;margin:4px 0 5px;letter-spacing:.3px}header small{color:rgba(255,255,255,.9)}.hero{display:flex;align-items:center;gap:14px;position:relative;z-index:1}.container{max-width:760px;margin:auto;padding:16px 14px 30px}.card{background:var(--surface);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);border:1px solid var(--line);border-radius:22px;padding:16px;margin-bottom:13px;box-shadow:var(--shadow)}.card.hero-card{padding:18px}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.gap{gap:8px}.stack{display:flex;flex-direction:column;gap:10px}.muted{color:var(--muted)}.small{font-size:12px}.tag{font-size:12px;border-radius:999px;padding:6px 10px;background:var(--tag-bg);color:var(--tag-text);white-space:nowrap;font-weight:650}.warn{color:var(--warn-text);background:var(--warn-bg)}.title{font-weight:780;font-size:17px}.big{font-weight:850;font-size:30px}.sub{font-size:13px;color:var(--muted);line-height:1.65}.btn{border:0;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-strong));color:#fff;padding:12px 16px;font-weight:700;box-shadow:var(--shadow-soft)}.btn.secondary{background:var(--brand-2);color:var(--brand-2-text);box-shadow:none}.btn.danger{background:var(--danger-bg);color:var(--danger-text);box-shadow:none}.btn.sm{padding:8px 11px;font-size:13px;border-radius:12px}.btn:disabled{opacity:.45}input,select,textarea{background:var(--surface-strong);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:11px 12px;width:100%;min-width:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}input[type=checkbox]{width:21px;height:21px;accent-color:var(--brand);flex-shrink:0}input[type=date]{min-width:0}label{font-size:13px;color:var(--muted);display:block;margin:7px 0 5px}.field{flex:1;min-width:0}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.progress{height:10px;background:var(--surface-2);border-radius:999px;overflow:hidden}.progress span{display:block;background:linear-gradient(90deg,var(--progress),var(--brand-strong));height:100%;transition:width .2s}.ex{padding:14px 0;border-bottom:1px solid var(--line)}.ex:last-child{border:0}.done{opacity:.67}.done .exname{text-decoration:line-through}.setline{display:grid;grid-template-columns:28px 1fr 1fr 28px;gap:8px;align-items:center;margin:7px 0}.setline input{padding:9px}.setline span{text-align:center;color:var(--muted);font-size:12px}.tabs{position:fixed;bottom:10px;left:10px;right:10px;display:flex;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:24px;padding:4px 4px calc(4px + env(safe-area-inset-bottom)/2);z-index:10;box-shadow:0 10px 28px rgba(0,0,0,.08)}.tabs button{flex:1;background:none;border:0;padding:12px 2px;color:var(--tab);font-size:11px;border-radius:18px}.tabs button b{display:block;font-size:19px;margin-bottom:4px}.tabs button.active{color:white;font-weight:800;background:linear-gradient(110deg,var(--brand-strong),var(--brand))}.hide{display:none!important}.overlay{position:fixed;inset:0;background:var(--overlay);z-index:30;display:flex;align-items:flex-end;justify-content:center;padding:10px}.sheet{background:var(--surface-strong);width:100%;max-width:760px;border-radius:24px;max-height:91vh;overflow:auto;padding:18px 16px calc(24px + env(safe-area-inset-bottom));box-shadow:0 20px 40px rgba(0,0,0,.12)}.modalhead{position:sticky;top:-18px;background:var(--surface-strong);z-index:2;padding:6px 0 12px;border-bottom:1px solid var(--line);margin-bottom:9px}.day{padding:14px;border:1px solid var(--line);border-radius:17px;margin-bottom:8px;background:var(--surface-strong)}.today{border-color:var(--brand);background:var(--surface-2)}.pill{padding:6px 10px;border-radius:999px;background:var(--pill-bg);color:var(--pill-text);font-size:12px;font-weight:600}.message{position:fixed;bottom:calc(104px + env(safe-area-inset-bottom));left:14px;right:14px;max-width:700px;margin:auto;padding:12px 15px;background:linear-gradient(135deg,var(--brand),var(--brand-strong));color:#fff;border-radius:14px;z-index:100;display:none;text-align:center;box-shadow:var(--shadow-soft)}.dangertext{color:var(--danger-text)}.textbtn{background:none;border:0;color:var(--brand);font-size:13px;padding:5px}.listrow{padding:12px 0;border-bottom:1px solid var(--line)}.listrow:last-child{border:0}.hint{padding:12px;background:var(--hint-bg);border-radius:14px;font-size:12px;color:var(--hint-text);line-height:1.7}.sectionhead{font-size:15px;font-weight:780;margin:15px 0 10px}.nowrap{white-space:nowrap}.theme-actions .btn{width:100%}.mini-kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.mini-kpi .box{background:var(--surface-strong);border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}.motiv{margin-top:8px}.motivation-line{font-size:13px;opacity:.95}@media(min-width:768px){.tabs{left:50%;transform:translateX(-50%);max-width:760px}.overlay{align-items:center}.sheet{max-height:85vh}}
 
-/* V2.3.2 analytics */
+/* V2.3.3 analytics */
 .stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
 .stat-tile{padding:15px;border-radius:17px;background:var(--surface-2);border:1px solid var(--line)}
 .stat-tile .number{font-size:27px;font-weight:850;line-height:1.25;margin:5px 0}
@@ -93,7 +93,7 @@ header{padding:calc(3px + env(safe-area-inset-top)) 14px 3px}
 .tick[aria-checked=false]{border-color:#80abef;background:#f5faff}
 .tabs{background:#ffffffef;border-color:#c7dcfc}
 input:focus,select:focus,textarea:focus{outline:2px solid #4499ff;outline-offset:1px}
-</style></head><body><header><div class="row" style="max-width:732px;margin:auto"><h1>每周训练</h1><div class="tools"><small>V2.3.2</small><button data-nav="settings" class="settings-link">⚙ 设置</button></div></div></header><main class="container" id="app"></main><nav class="tabs" id="tabs"></nav><div class="message" id="toast"></div><div id="modal"></div><script>
+</style></head><body><header><div class="row" style="max-width:732px;margin:auto"><h1>每周训练</h1><div class="tools"><small>V2.3.3</small><button data-nav="settings" class="settings-link">⚙ 设置</button></div></div></header><main class="container" id="app"></main><nav class="tabs" id="tabs"></nav><div class="message" id="toast"></div><div id="modal"></div><script>
 'use strict';
 const KEY='eason-weekly-v2'
 const initial=()=>({version:2,createdAt:new Date().toISOString(),profile:{name:'我的训练计划',height:'',startWeight:'',targetWeight:''},routines:[
@@ -177,10 +177,18 @@ function planLine(item,label){
     <div class="sub">${e(item.sets)} 组 × ${e(reps)} 次${weight}</div></div></div>`
 }
 
+function cardioOptions(cardio,post){
+  return `<div class="sub">独立有氧 · 每次 ${e(cardio.minutes)} 分钟</div>
+    <div class="small muted">${e(cardio.method)}</div>
+    ${post>0?`<div class="sub" style="margin-top:6px">力量后有氧 · 每次 ${e(post)} 分钟</div>
+    <div class="small muted">两种方式可自由组合，每完成一次计 1 次。</div>`:''}`
+}
+
 function planBody(plan,history=false){
   if(plan.type==='cardio'){
-    const {method,minutes}=plan.cardio
-    return `<p>${e(method||'独立有氧')}${minutes?' · '+e(minutes)+' 分钟':''}</p>`
+    if(history && plan.postCardioMinutes==null)return `<p>有氧 · 已完成 1 次</p><div class="sub">原计划 · ${e(plan.cardio.method)} · ${e(plan.cardio.minutes)} 分钟</div>`
+    return (history?'<p>有氧 · 已完成 1 次</p><b>打卡时的计划</b>':'<p>完成有氧后，在「本周」勾选 1 次有氧。</p>')+
+      cardioOptions(plan.cardio,plan.postCardioMinutes)
   }
   const template=history&&!plan.planSnapshot
     ?db.routines.find(r=>r.id===plan.routineId)?.exercises:[]
@@ -201,11 +209,11 @@ function planBody(plan,history=false){
       ${details?`<p class="sub">原记录 · ${e(item.name)} · ${details}</p>`:''}</div></section>`
   })
   const minutes=plan.postCardioMinutes
-  return groups.join('')+(minutes?`<p class="sub">力量后可选有氧 · ${e(minutes)} 分钟</p>`:'')
+  return groups.join('')+(minutes?`<p class="sub">力量后有氧 · ${e(minutes)} 分钟${history?'':'。完成后在「有氧」勾选 1 次。'}</p>`:'')
 }
 
 function currentPlan(id){
-  if(id==='cardio')return {type:'cardio',routineName:'有氧',cardio:copy(db.cardio),exercises:[]}
+  if(id==='cardio')return {type:'cardio',routineName:'有氧',cardio:copy(db.cardio),postCardioMinutes:db.postCardioMinutes,exercises:[]}
   const routine=db.routines.find(r=>r.id===id)
   return {type:'strength',routineId:id,routineName:routine.name,focus:routine.focus,
     exercises:copy(routine.exercises),postCardioMinutes:db.postCardioMinutes}
@@ -371,10 +379,8 @@ function render(){document.getElementById('tabs').innerHTML=[['today','◉','本
 function renderWeek(){return `<div class="card"><div class="row"><div class="title">每周训练目标</div><button class="btn secondary sm" data-action="edit-week">调整次数</button></div>
 ${categories().map(r=>`<div class="row listrow"><b>${e(r.name)}</b><span>${goalsFor(weekStart())[r.id]||0} 次</span></div>`).join('')}</div><div class="card"><div class="row"><div><div class="title">训练模板（可以修改）</div><div class="sub">修改动作、组数、目标次数与建议重量</div></div></div>${db.routines.map(r=>`<div class="listrow"><div class="row"><div><b>${e(r.name)}</b><div class="sub">${e(r.focus)} · ${r.exercises.length}项</div></div><button class="btn secondary sm" data-action="edit-routine" data-id="${e(r.id)}">编辑动作</button></div><div class="small muted" style="margin-top:5px">${r.exercises.map(x=>e(x.name)+(x.alternatives?.length?'（'+x.alternatives.length+' 个备选）':'')).join(' / ')}</div></div>`).join('')}<div class="row" style="margin-top:12px"><button class="btn secondary sm" data-action="edit-cardio">调整有氧目标</button><button class="btn secondary sm" data-action="add-routine">新增模板</button></div>
   <div class="listrow" style="overflow-wrap:anywhere">
-    <b>独立有氧</b>
-    <div class="sub">每周 ${e(goalsFor(weekStart()).cardio||0)} 次 · 每次 ${e(db.cardio.minutes)} 分钟</div>
-    <div class="small muted" style="margin-top:5px">${e(db.cardio.method)}</div>
-    <div class="sub">力量后可选有氧 · ${db.postCardioMinutes>0?e(db.postCardioMinutes)+' 分钟':'未安排'}</div>
+    <b>有氧 · 每周合计 ${e(goalsFor(weekStart()).cardio||0)} 次</b>
+    ${cardioOptions(db.cardio,db.postCardioMinutes)}
   </div></div>`}
 
 
@@ -403,7 +409,7 @@ function renderSettings(){return `<div class="card"><div class="row"><div class=
 function openModal(title,body,actions=''){document.getElementById('modal').innerHTML=`<div class="overlay"><div class="sheet ${modalState?.kind==='routine'?'routine-sheet':''}"><div class="modalhead row"><div class="title">${e(title)}</div><div class="tools">${modalState?.kind==='routine'?'<button class="btn sm" data-action="save-routine">保存</button>':''}<button class="btn secondary sm" data-action="close-modal">关闭 ×</button></div></div>${body}${actions}</div></div>`;}
 function closeModal(){document.getElementById('modal').innerHTML='';modalState=null}
 
-function editCardio(){modalState={kind:'cardio'};openModal('修改有氧计划',`<label>独立有氧时长（分钟）</label><input id="cardioDuration" type="number" min="5" max="180" value="${e(db.cardio.minutes)}"><label>独立有氧方式</label><input id="cardioMethod" value="${e(db.cardio.method)}"><label>力量后选做有氧（分钟）</label><input id="postDuration" type="number" min="0" max="120" value="${e(db.postCardioMinutes)}">`,`<button class="btn" style="width:100%;margin-top:15px" data-action="save-cardio">保存有氧目标</button>`)}
+function editCardio(){modalState={kind:'cardio'};openModal('修改有氧计划',`<p class="sub">独立有氧和力量后有氧共用每周次数目标。</p><label>独立有氧时长（分钟）</label><input id="cardioDuration" type="number" min="5" max="180" value="${e(db.cardio.minutes)}"><label>独立有氧方式</label><input id="cardioMethod" value="${e(db.cardio.method)}"><label>力量后有氧（分钟，填 0 关闭）</label><input id="postDuration" type="number" min="0" max="120" value="${e(db.postCardioMinutes)}">`,`<button class="btn" style="width:100%;margin-top:15px" data-action="save-cardio">保存有氧目标</button>`)}
 function editRoutine(id){let r=db.routines.find(x=>x.id===id);if(!r)return;modalState={kind:'routine',id};openModal('编辑训练模板',`<div class="grid2"><div><label for="routineName">模板名称</label><input id="routineName" value="${e(r.name)}"></div><div><label for="routineFocus">训练重点</label><input id="routineFocus" value="${e(r.focus)}"></div></div><div id="exedit">${r.exercises.map(exEditRow).join('')}</div><button class="btn secondary sm" data-action="add-ex">+ 新增动作</button>`,`<button class="btn" style="width:100%;margin-top:14px" data-action="save-routine">保存全部修改</button>${db.routines.length>1?'<button class="btn danger" style="width:100%;margin-top:8px" data-action="delete-routine">删除此模板</button>':''}`)}
 function exEditRow(x){return `<div class="card ex-editor" data-exid="${e(x.id)}" style="background:#f5f9ff;margin-bottom:8px"><div class="row"><b>主选</b><div><button class="textbtn" data-action="ex-up">↑</button><button class="textbtn" data-action="ex-down">↓</button><button class="textbtn dangertext" data-action="ex-remove">删除</button></div></div>${exerciseFields(x)}
   <div class="alternatives">${(x.alternatives||[]).map(alternativeEditor).join('')}</div>
