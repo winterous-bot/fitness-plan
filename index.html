@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#113c99"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="训练计划"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><meta name="version" content="2.4.2"><title>每周训练</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#113c99"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="训练计划"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><meta name="version" content="2.4.3"><title>每周训练</title><style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-synthesis:none;--glass:blur(12px);
  --bg:#edf4ff;--surface:#fff;--surface-strong:#fff;--surface-2:#eef5ff;--line:#dbe7f8;
  --text:#102954;--muted:#506888;--header1:#113c99;--header2:#087ade;
@@ -13,7 +13,7 @@
 
 *{box-sizing:border-box}html{background:var(--bg)}body{margin:0;padding-bottom:calc(94px + env(safe-area-inset-bottom));color:var(--text);background:radial-gradient(circle at top right, rgba(255,255,255,.65), transparent 34%),linear-gradient(180deg,var(--bg),var(--bg))}button,input,select,textarea{font:inherit}button{cursor:pointer;transition:transform .12s ease,box-shadow .16s ease,opacity .16s ease}button:active{transform:scale(.98)}header{background:linear-gradient(135deg,var(--header1),var(--header2));color:#fff;padding:calc(18px + env(safe-area-inset-top)) 18px 18px;box-shadow:0 10px 28px rgba(0,0,0,.08);position:relative;overflow:hidden}header:after{content:'';position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.16);filter:blur(2px)}header h1{font-size:24px;margin:4px 0 5px;letter-spacing:.3px}header small{color:rgba(255,255,255,.9)}.hero{display:flex;align-items:center;gap:14px;position:relative;z-index:1}.container{max-width:760px;margin:auto;padding:16px 14px 30px}.card{background:var(--surface);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);border:1px solid var(--line);border-radius:22px;padding:16px;margin-bottom:13px;box-shadow:var(--shadow)}.card.hero-card{padding:18px}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.gap{gap:8px}.stack{display:flex;flex-direction:column;gap:10px}.muted{color:var(--muted)}.small{font-size:12px}.tag{font-size:12px;border-radius:999px;padding:6px 10px;background:var(--tag-bg);color:var(--tag-text);white-space:nowrap;font-weight:650}.warn{color:var(--warn-text);background:var(--warn-bg)}.title{font-weight:780;font-size:17px}.big{font-weight:850;font-size:30px}.sub{font-size:13px;color:var(--muted);line-height:1.65}.btn{border:0;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-strong));color:#fff;padding:12px 16px;font-weight:700;box-shadow:var(--shadow-soft)}.btn.secondary{background:var(--brand-2);color:var(--brand-2-text);box-shadow:none}.btn.danger{background:var(--danger-bg);color:var(--danger-text);box-shadow:none}.btn.sm{padding:8px 11px;font-size:13px;border-radius:12px}.btn:disabled{opacity:.45}input,select,textarea{background:var(--surface-strong);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:11px 12px;width:100%;min-width:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}input[type=checkbox]{width:21px;height:21px;accent-color:var(--brand);flex-shrink:0}input[type=date]{min-width:0}label{font-size:13px;color:var(--muted);display:block;margin:7px 0 5px}.field{flex:1;min-width:0}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.progress{height:10px;background:var(--surface-2);border-radius:999px;overflow:hidden}.progress span{display:block;background:linear-gradient(90deg,var(--progress),var(--brand-strong));height:100%;transition:width .2s}.ex{padding:14px 0;border-bottom:1px solid var(--line)}.ex:last-child{border:0}.done{opacity:.67}.done .exname{text-decoration:line-through}.setline{display:grid;grid-template-columns:28px 1fr 1fr 28px;gap:8px;align-items:center;margin:7px 0}.setline input{padding:9px}.setline span{text-align:center;color:var(--muted);font-size:12px}.tabs{position:fixed;bottom:10px;left:10px;right:10px;display:flex;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:24px;padding:4px 4px calc(4px + env(safe-area-inset-bottom)/2);z-index:10;box-shadow:0 10px 28px rgba(0,0,0,.08)}.tabs button{flex:1;background:none;border:0;padding:12px 2px;color:var(--tab);font-size:11px;border-radius:18px}.tabs button b{display:block;font-size:19px;margin-bottom:4px}.tabs button.active{color:white;font-weight:800;background:linear-gradient(110deg,var(--brand-strong),var(--brand))}.hide{display:none!important}.overlay{position:fixed;inset:0;background:var(--overlay);z-index:30;display:flex;align-items:flex-end;justify-content:center;padding:10px}.sheet{background:var(--surface-strong);width:100%;max-width:760px;border-radius:24px;max-height:91vh;overflow:auto;padding:18px 16px calc(24px + env(safe-area-inset-bottom));box-shadow:0 20px 40px rgba(0,0,0,.12)}.modalhead{position:sticky;top:-18px;background:var(--surface-strong);z-index:2;padding:6px 0 12px;border-bottom:1px solid var(--line);margin-bottom:9px}.day{padding:14px;border:1px solid var(--line);border-radius:17px;margin-bottom:8px;background:var(--surface-strong)}.today{border-color:var(--brand);background:var(--surface-2)}.pill{padding:6px 10px;border-radius:999px;background:var(--pill-bg);color:var(--pill-text);font-size:12px;font-weight:600}.message{position:fixed;bottom:calc(104px + env(safe-area-inset-bottom));left:14px;right:14px;max-width:700px;margin:auto;padding:12px 15px;background:linear-gradient(135deg,var(--brand),var(--brand-strong));color:#fff;border-radius:14px;z-index:100;display:none;text-align:center;box-shadow:var(--shadow-soft)}.dangertext{color:var(--danger-text)}.textbtn{background:none;border:0;color:var(--brand);font-size:13px;padding:5px}.listrow{padding:12px 0;border-bottom:1px solid var(--line)}.listrow:last-child{border:0}.hint{padding:12px;background:var(--hint-bg);border-radius:14px;font-size:12px;color:var(--hint-text);line-height:1.7}.sectionhead{font-size:15px;font-weight:780;margin:15px 0 10px}.nowrap{white-space:nowrap}.theme-actions .btn{width:100%}.mini-kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.mini-kpi .box{background:var(--surface-strong);border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}.motiv{margin-top:8px}.motivation-line{font-size:13px;opacity:.95}@media(min-width:768px){.tabs{left:50%;transform:translateX(-50%);max-width:760px}.overlay{align-items:center}.sheet{max-height:85vh}}
 
-/* V2.4.2 analytics */
+/* V2.4.3 analytics */
 .stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
 .stat-tile{padding:15px;border-radius:17px;background:var(--surface-2);border:1px solid var(--line)}
 .stat-tile .number{font-size:27px;font-weight:850;line-height:1.25;margin:5px 0}
@@ -104,7 +104,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #4499ff;outline-offset
 .editable button{min-height:36px;align-self:center}
 #quickFields{margin:12px 0}
 #quickFields input{font-size:16px}
-</style></head><body><header><div class="row" style="max-width:732px;margin:auto"><h1>每周训练</h1><div class="tools"><small>V2.4.2</small><button data-nav="settings" class="settings-link">⚙ 设置</button></div></div></header><main class="container" id="app"></main><nav class="tabs" id="tabs"></nav><div class="message" id="toast"></div><div id="modal"></div><script>
+</style></head><body><header><div class="row" style="max-width:732px;margin:auto"><h1>每周训练</h1><div class="tools"><small>V2.4.3</small><button data-nav="settings" class="settings-link">⚙ 设置</button></div></div></header><main class="container" id="app"></main><nav class="tabs" id="tabs"></nav><div class="message" id="toast"></div><div id="modal"></div><script>
 'use strict';
 const KEY='eason-weekly-v2'
 const initial=()=>({version:2,createdAt:new Date().toISOString(),profile:{name:'我的训练计划',height:'',startWeight:'',targetWeight:''},routines:[
@@ -319,7 +319,7 @@ function showRecord(id){
   if(!log)return
   const extra=log.type==='strength' && log.cardio?.done
     ?`<p>${e(log.cardio.method)} · ${e(log.cardio.minutes)} 分钟</p>`:''
-  openModal(log.routineName+' · '+log.date,planBody(log,true)+extra+
+  openModal(log.routineName+' · '+log.date,`<p class="sub">完成时间 · ${e(completionTime(log))}</p>`+planBody(log,true)+extra+
     (log.notes?`<p>${e(log.notes)}</p>`:''),
     `<button class="btn danger sm" data-action="reset-log" data-id="${e(id)}">删除本次记录</button>`)
 }
@@ -386,7 +386,7 @@ function renderToday(){
     <div class="sub">本周剩 ${day.remaining} 天（含今天）</div></div>
     <div class="row" style="margin-top:10px"><strong style="font-size:26px">${done} / ${planned} 次</strong><span class="tag">${status}</span></div>
     <div class="progress" style="margin:12px 0"><span style="width:${planned?100*done/planned:0}%"></span></div>
-    <div class="sub"><span style="display:inline-block">本周 ${fullDate(start)}</span> <span style="display:inline-block">至 ${fullDate(plusDays(start,6))}</span> <span style="display:inline-block">点圆圈打卡或撤销</span></div></div>
+    <div class="sub"><span style="display:inline-block">本周 ${fullDate(start)}</span> <span style="display:inline-block">至 ${fullDate(plusDays(start,6))}</span> <span style="display:inline-block">点圆圈确认打卡，撤销需二次确认</span></div></div>
     ${rows.filter(row=>row.count).map(renderGoal).join('')}`
 }
 function renderGoal({id,count,records,completed}){
@@ -426,20 +426,50 @@ function saveGoals(){
   closeModal()
   render()
 }
-function toggleSlot(el){
+function completionTime(record){
+  const ms=Date.parse(record.finishedAt)
+  const local=Number.isFinite(ms)?new Date(ms+28800000).toISOString():''
+  return fullDate(record.date)+(local.slice(0,10)===record.date?' '+local.slice(11,16)+'（北京时间）':'')
+}
+function askTick(el){
   const {id,slot,log,week}=el.dataset
   if(week!==weekStart())return render()
-  const record=db.logs.find(l=>l.id===log)
-  if(!record){
-    const plan=currentPlan(id)
-    db.logs.push({...plan,id:uid(),slot:Number(slot),date:today(),quick:true,planSnapshot:true,finished:true,
-      finishedAt:new Date().toISOString(),cardio:plan.cardio||{done:false,minutes:'',method:''}})
-  }else{
-    if(!record.quick)db.archivedDrafts=(db.archivedDrafts||[]).concat(record)
-    db.logs=db.logs.filter(l=>l!==record)
+  if(log)return askUndo(log)
+  const plan=currentPlan(id)
+  const now=new Date(Date.now())
+  const date=new Date(now.getTime()+28800000).toISOString().slice(0,10)
+  const record={...plan,id:uid(),slot:Number(slot),date,quick:true,planSnapshot:true,finished:true,
+    finishedAt:now.toISOString(),cardio:plan.cardio||{done:false,minutes:'',method:''}}
+  modalState={kind:'check-in',record,start:week}
+  openModal('确认打卡',`<p>确认已完成 <b>${e(plan.routineName)} · 第 ${record.slot+1} 次</b>？</p>
+    <p>${completionTime(record)}</p>`,
+    '<div class="row"><button class="btn secondary" data-action="close-modal">取消</button><button class="btn" data-action="confirm-tick">确认完成</button></div>')
+}
+function askUndo(id,final=false){
+  const record=db.logs.find(l=>l.id===id)
+  if(!record)return
+  modalState={kind:final?'undo-final':'undo',record}
+  const label=e(record.routineName)+(Number.isInteger(record.slot)?' · 第 '+(record.slot+1)+' 次':'')
+  const keep='<button class="btn secondary" data-action="close-modal">保留记录</button>'
+  openModal(final?'再次确认撤销':'该训练已完成',`<p><b>${label}</b></p><p>${completionTime(record)}</p>
+    <p class="sub">${final?'撤销后将移除这次打卡和训练明细，并重新统计完成次数。':'本次打卡已锁定。如需更正，请继续撤销。'}</p>`,
+    '<div class="row">'+(final?'<button class="btn danger" data-action="confirm-undo">确认撤销打卡</button>'+keep:
+    keep+'<button class="btn danger" data-action="request-undo">继续撤销</button>')+'</div>')
+}
+function commitTick(undo){
+  if(modalState?.kind!==(undo?'undo-final':'check-in'))return
+  const {record,start}=modalState
+  if(!undo&&(start!==weekStart()||record.date!==today())){
+    closeModal();render();return toast('日期已变化，请重新打卡')
   }
-  save()
+  if(undo&&!db.logs.includes(record))return closeModal()
+  const before=db
+  db={...before,logs:undo?before.logs.filter(l=>l!==record):before.logs.concat(record)}
+  if(undo&&!record.quick)db.archivedDrafts=(before.archivedDrafts||[]).concat(record)
+  try{save()}catch{db=before;return alert('保存失败，请检查本机存储空间后重试')}
+  closeModal()
   render()
+  toast(undo?'已撤销打卡':'已确认完成')
 }
 async function checkUpdate(button){
   button.disabled=true
@@ -525,19 +555,15 @@ function handleAction(action,el){
     case 'quick-edit':return quickEdit(el)
     case 'quick-save':return finishQuick(true)
     case 'quick-cancel':return finishQuick(false)
-    case 'tick':return toggleSlot(el)
+    case 'tick':return askTick(el)
+    case 'confirm-tick':return commitTick(false)
+    case 'request-undo':if(modalState?.kind==='undo')askUndo(modalState.record.id,true);return
+    case 'confirm-undo':return commitTick(true)
     case 'preview':return previewPlan(el)
     case 'update':return checkUpdate(el)
     case 'edit-week':return editWeek()
     case 'save-week':return saveGoals()
-    case 'reset-log':
-      if(confirm('确认删除本次训练的全部明细和打卡？')){
-        db.logs=db.logs.filter(x=>x.id!==el.dataset.id)
-        save()
-        closeModal()
-        render()
-      }
-      break
+    case 'reset-log':return askUndo(el.dataset.id)
     case 'open-history':return showRecord(el.dataset.id)
     case 'edit-cardio':editCardio();break;case 'save-cardio':{let a=n(document.getElementById('cardioDuration').value),b=n(document.getElementById('postDuration').value);if(a<5||a>180||b<0||b>120){alert('请输入合理的有氧时间');return}db.cardio.minutes=a;db.cardio.method=document.getElementById('cardioMethod').value.trim()||'椭圆机';db.postCardioMinutes=b;save();closeModal();render();toast('有氧目标已更新');break}case 'edit-routine':editRoutine(el.dataset.id);break;case 'add-routine':addRoutine();break;case 'add-ex':document.getElementById(el.dataset.target).insertAdjacentHTML('beforeend',exEditRow({id:uid(),name:'',sets:2,min:10,max:12,targetKg:null,note:''}));break;case 'ex-remove':el.closest('.ex-editor').remove();break;case 'ex-up':{let row=el.closest('.ex-editor');if(row.previousElementSibling)row.parentNode.insertBefore(row,row.previousElementSibling);break}case 'ex-down':{let row=el.closest('.ex-editor');if(row.nextElementSibling)row.parentNode.insertBefore(row.nextElementSibling,row);break}case 'save-routine':{let r=db.routines.find(x=>x.id===modalState?.id);if(!r)return;try{const [exercises,hotelExercises]=['exedit','hotelEdit'].map(id=>Array.from(document.getElementById(id).children,readEditor));if(!exercises.length&&!hotelExercises.length)throw Error('至少保留一个训练动作');let name=document.getElementById('routineName').value.trim();if(!name)throw Error('模板名称不能为空');r.name=name;r.focus=document.getElementById('routineFocus').value.trim();r.exercises=exercises;r.hotelExercises=hotelExercises;save();closeModal();render();toast('模板已保存，旧训练记录不变')}catch(ex){alert(ex.message)}break}case 'delete-routine':{if(db.routines.length<=1)return;if(!confirm('删除此模板？既往训练记录会保留。'))return;const goals={...goalsFor(weekStart())};delete goals[modalState.id];db.plans[weekStart()]=goals;db.routines=db.routines.filter(x=>x.id!==modalState.id);save();closeModal();render();break}case 'close-modal':closeModal();break;case 'edit-profile':editProfile();break;case 'save-profile':{let h=n(document.getElementById('pheight').value),s=n(document.getElementById('pstart').value),t=n(document.getElementById('ptarget').value);if(h<100||h>230||s<25||s>300||t<25||t>300){alert('请检查身高体重');return}db.profile={name:document.getElementById('pname').value.trim()||'训练计划',height:h,startWeight:s,targetWeight:t};save();closeModal();render();break}case 'add-weight':{let date=document.getElementById('weightDate').value,w=n(document.getElementById('weightValue').value);if(!date||w<25||w>300){alert('请输入有效日期和体重');return}let existing=db.weights.find(x=>x.date===date);if(existing){if(!confirm('该日期已有体重，是否覆盖？'))return;existing.weight=w}else db.weights.push({id:uid(),date,weight:w});save();render();toast('体重已保存');break}case 'edit-weight':editWeight(el.dataset.id);break;case 'save-weight':{let w=db.weights.find(x=>x.id===modalState?.id);let date=document.getElementById('editWDate').value,value=n(document.getElementById('editWValue').value);if(!w||!date||value<25||value>300){alert('请检查日期和体重');return}if(db.weights.some(x=>x.id!==w.id&&x.date===date)){alert('该日期已有其他记录');return}w.date=date;w.weight=value;save();closeModal();render();break}case 'delete-weight':{if(!confirm('删除这条体重记录？'))return;db.weights=db.weights.filter(x=>x.id!==el.dataset.id);save();render();break}case 'export':download('每周训练-完整备份-'+today()+'.json',JSON.stringify({format:'weekly-v2',exportedAt:new Date().toISOString(),data:db},null,2));toast('已生成备份文件');break;case 'import':document.getElementById('importfile').click();break;case 'reset-all':{if(!confirm('清空全部训练与体重数据、恢复默认计划？此操作无法撤销。请先导出备份。'))return;if(!confirm('再次确认：删除当前全部数据？'))return;db=initial();save();nav('today');toast('已恢复默认计划');break}default:break}}
 document.addEventListener('click',ev=>{let btn=ev.target.closest('[data-nav],[data-action]');if(!btn)return;if(btn.dataset.nav){nav(btn.dataset.nav);return}handleAction(btn.dataset.action,btn)});
