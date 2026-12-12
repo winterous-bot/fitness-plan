@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#113c99"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="训练计划"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><meta name="version" content="2.4.3"><title>每周训练</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#113c99"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="训练计划"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><meta name="version" content="2.5.0"><title>每周训练</title><style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-synthesis:none;--glass:blur(12px);
  --bg:#edf4ff;--surface:#fff;--surface-strong:#fff;--surface-2:#eef5ff;--line:#dbe7f8;
  --text:#102954;--muted:#506888;--header1:#113c99;--header2:#087ade;
@@ -13,7 +13,7 @@
 
 *{box-sizing:border-box}html{background:var(--bg)}body{margin:0;padding-bottom:calc(94px + env(safe-area-inset-bottom));color:var(--text);background:radial-gradient(circle at top right, rgba(255,255,255,.65), transparent 34%),linear-gradient(180deg,var(--bg),var(--bg))}button,input,select,textarea{font:inherit}button{cursor:pointer;transition:transform .12s ease,box-shadow .16s ease,opacity .16s ease}button:active{transform:scale(.98)}header{background:linear-gradient(135deg,var(--header1),var(--header2));color:#fff;padding:calc(18px + env(safe-area-inset-top)) 18px 18px;box-shadow:0 10px 28px rgba(0,0,0,.08);position:relative;overflow:hidden}header:after{content:'';position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:rgba(255,255,255,.16);filter:blur(2px)}header h1{font-size:24px;margin:4px 0 5px;letter-spacing:.3px}header small{color:rgba(255,255,255,.9)}.hero{display:flex;align-items:center;gap:14px;position:relative;z-index:1}.container{max-width:760px;margin:auto;padding:16px 14px 30px}.card{background:var(--surface);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);border:1px solid var(--line);border-radius:22px;padding:16px;margin-bottom:13px;box-shadow:var(--shadow)}.card.hero-card{padding:18px}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.gap{gap:8px}.stack{display:flex;flex-direction:column;gap:10px}.muted{color:var(--muted)}.small{font-size:12px}.tag{font-size:12px;border-radius:999px;padding:6px 10px;background:var(--tag-bg);color:var(--tag-text);white-space:nowrap;font-weight:650}.warn{color:var(--warn-text);background:var(--warn-bg)}.title{font-weight:780;font-size:17px}.big{font-weight:850;font-size:30px}.sub{font-size:13px;color:var(--muted);line-height:1.65}.btn{border:0;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-strong));color:#fff;padding:12px 16px;font-weight:700;box-shadow:var(--shadow-soft)}.btn.secondary{background:var(--brand-2);color:var(--brand-2-text);box-shadow:none}.btn.danger{background:var(--danger-bg);color:var(--danger-text);box-shadow:none}.btn.sm{padding:8px 11px;font-size:13px;border-radius:12px}.btn:disabled{opacity:.45}input,select,textarea{background:var(--surface-strong);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:11px 12px;width:100%;min-width:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}input[type=checkbox]{width:21px;height:21px;accent-color:var(--brand);flex-shrink:0}input[type=date]{min-width:0}label{font-size:13px;color:var(--muted);display:block;margin:7px 0 5px}.field{flex:1;min-width:0}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.progress{height:10px;background:var(--surface-2);border-radius:999px;overflow:hidden}.progress span{display:block;background:linear-gradient(90deg,var(--progress),var(--brand-strong));height:100%;transition:width .2s}.ex{padding:14px 0;border-bottom:1px solid var(--line)}.ex:last-child{border:0}.done{opacity:.67}.done .exname{text-decoration:line-through}.setline{display:grid;grid-template-columns:28px 1fr 1fr 28px;gap:8px;align-items:center;margin:7px 0}.setline input{padding:9px}.setline span{text-align:center;color:var(--muted);font-size:12px}.tabs{position:fixed;bottom:10px;left:10px;right:10px;display:flex;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:24px;padding:4px 4px calc(4px + env(safe-area-inset-bottom)/2);z-index:10;box-shadow:0 10px 28px rgba(0,0,0,.08)}.tabs button{flex:1;background:none;border:0;padding:12px 2px;color:var(--tab);font-size:11px;border-radius:18px}.tabs button b{display:block;font-size:19px;margin-bottom:4px}.tabs button.active{color:white;font-weight:800;background:linear-gradient(110deg,var(--brand-strong),var(--brand))}.hide{display:none!important}.overlay{position:fixed;inset:0;background:var(--overlay);z-index:30;display:flex;align-items:flex-end;justify-content:center;padding:10px}.sheet{background:var(--surface-strong);width:100%;max-width:760px;border-radius:24px;max-height:91vh;overflow:auto;padding:18px 16px calc(24px + env(safe-area-inset-bottom));box-shadow:0 20px 40px rgba(0,0,0,.12)}.modalhead{position:sticky;top:-18px;background:var(--surface-strong);z-index:2;padding:6px 0 12px;border-bottom:1px solid var(--line);margin-bottom:9px}.day{padding:14px;border:1px solid var(--line);border-radius:17px;margin-bottom:8px;background:var(--surface-strong)}.today{border-color:var(--brand);background:var(--surface-2)}.pill{padding:6px 10px;border-radius:999px;background:var(--pill-bg);color:var(--pill-text);font-size:12px;font-weight:600}.message{position:fixed;bottom:calc(104px + env(safe-area-inset-bottom));left:14px;right:14px;max-width:700px;margin:auto;padding:12px 15px;background:linear-gradient(135deg,var(--brand),var(--brand-strong));color:#fff;border-radius:14px;z-index:100;display:none;text-align:center;box-shadow:var(--shadow-soft)}.dangertext{color:var(--danger-text)}.textbtn{background:none;border:0;color:var(--brand);font-size:13px;padding:5px}.listrow{padding:12px 0;border-bottom:1px solid var(--line)}.listrow:last-child{border:0}.hint{padding:12px;background:var(--hint-bg);border-radius:14px;font-size:12px;color:var(--hint-text);line-height:1.7}.sectionhead{font-size:15px;font-weight:780;margin:15px 0 10px}.nowrap{white-space:nowrap}.theme-actions .btn{width:100%}.mini-kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.mini-kpi .box{background:var(--surface-strong);border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}.motiv{margin-top:8px}.motivation-line{font-size:13px;opacity:.95}@media(min-width:768px){.tabs{left:50%;transform:translateX(-50%);max-width:760px}.overlay{align-items:center}.sheet{max-height:85vh}}
 
-/* V2.4.3 analytics */
+/* V2.5.0 analytics */
 .stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
 .stat-tile{padding:15px;border-radius:17px;background:var(--surface-2);border:1px solid var(--line)}
 .stat-tile .number{font-size:27px;font-weight:850;line-height:1.25;margin:5px 0}
@@ -104,7 +104,35 @@ input:focus,select:focus,textarea:focus{outline:2px solid #4499ff;outline-offset
 .editable button{min-height:36px;align-self:center}
 #quickFields{margin:12px 0}
 #quickFields input{font-size:16px}
-</style></head><body><header><div class="row" style="max-width:732px;margin:auto"><h1>每周训练</h1><div class="tools"><small>V2.4.3</small><button data-nav="settings" class="settings-link">⚙ 设置</button></div></div></header><main class="container" id="app"></main><nav class="tabs" id="tabs"></nav><div class="message" id="toast"></div><div id="modal"></div><script>
+.week-compact .hero-card{padding:10px 13px;margin-bottom:8px}
+.week-compact .sub{font-size:12px;line-height:18px}
+.week-compact .progress{height:6px;margin:6px 0}
+.week-compact .row{gap:6px}
+.week-compact .tag{padding:3px 8px}
+.week-compact .week-count{font-size:21px;line-height:28px;white-space:nowrap}
+.week-compact .date-block .title{line-height:23px}
+.week-compact .week-range{font-size:12px;color:var(--muted);line-height:18px}
+.week-compact .sessions{display:grid;gap:6px}
+.sessions .session{padding:2px 12px 2px 7px;margin:0;min-height:60px;min-height:clamp(50px,calc((100svh - 332px - env(safe-area-inset-top) - env(safe-area-inset-bottom))/6),76px);border-radius:14px}
+.session .tick{width:34px;height:34px;margin:5px;position:relative;font-size:18px}
+.session .tick:after{content:'';position:absolute;inset:-7px}
+.session .btn{flex:none;min-height:38px;white-space:nowrap}
+.session .session-info{min-width:0;flex:1;overflow-wrap:anywhere}
+.session .session-info b{font-size:16px;line-height:21px}
+.session .session-info small{font-size:12px;color:var(--muted)}
+.session .session-info .sub{margin:0}
+.session .tick[aria-checked=true]+div .sub{color:#125ab4}
+.week-hint{text-align:center;font-size:12px;line-height:18px;margin-top:6px;color:var(--muted)}
+.container:has(.week-compact){padding-top:7px;padding-bottom:0}
+@media(max-height:710px){
+.week-compact .hero-card{padding:6px 10px}
+.week-compact .sessions{gap:4px}
+.week-compact .session{min-height:48px;padding-block:1px}
+.week-hint{display:none}
+body:has(.week-compact) .tabs button{padding:6px 2px}
+body:has(.week-compact){padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+}
+</style></head><body><header><div class="row" style="max-width:732px;margin:auto"><h1>每周训练</h1><div class="tools"><small>V2.5.0</small><button data-nav="settings" class="settings-link">⚙ 设置</button></div></div></header><main class="container" id="app"></main><nav class="tabs" id="tabs"></nav><div class="message" id="toast"></div><div id="modal"></div><script>
 'use strict';
 const KEY='eason-weekly-v2'
 const initial=()=>({version:2,createdAt:new Date().toISOString(),profile:{name:'我的训练计划',height:'',startWeight:'',targetWeight:''},routines:[
@@ -381,13 +409,13 @@ function renderToday(){
   const left=planned-done
   const atRisk=left>0 && day.remaining<=left
   const status=planned?(left?'还差 '+left+' 次':'本周全部完成'):'请设置每周次数'
-  return `<div class="card hero-card ${atRisk?'at-risk':''}"><div class="date-block">
+  return `<div class="week-compact"><div class="card hero-card ${atRisk?'at-risk':''}"><div class="date-block">
     <div class="title">${day.label}${atRisk?'<span class="risk-note" role="status">（本周计划有无法完成的风险）</span>':''}</div>
-    <div class="sub">本周剩 ${day.remaining} 天（含今天）</div></div>
-    <div class="row" style="margin-top:10px"><strong style="font-size:26px">${done} / ${planned} 次</strong><span class="tag">${status}</span></div>
-    <div class="progress" style="margin:12px 0"><span style="width:${planned?100*done/planned:0}%"></span></div>
-    <div class="sub"><span style="display:inline-block">本周 ${fullDate(start)}</span> <span style="display:inline-block">至 ${fullDate(plusDays(start,6))}</span> <span style="display:inline-block">点圆圈确认打卡，撤销需二次确认</span></div></div>
-    ${rows.filter(row=>row.count).map(renderGoal).join('')}`
+    <div class="row"><strong class="week-count">${done} / ${planned} 次</strong><div class="sub">本周剩 ${day.remaining} 天（含今天）</div><span class="tag">${status}</span></div></div>
+    <div class="progress"><span style="width:${planned?100*done/planned:0}%"></span></div>
+    <div class="week-range">本周 ${fullDate(start)} 至 ${fullDate(plusDays(start,6))}</div></div>
+    <div class="sessions">${rows.filter(row=>row.count).map(renderGoal).join('')}</div>
+    ${planned?'<div class="week-hint">点圆圈确认打卡，撤销需二次确认</div>':''}</div>`
 }
 function renderGoal({id,count,records,completed}){
   const routine=categories().find(r=>r.id===id)
@@ -397,15 +425,15 @@ function renderGoal({id,count,records,completed}){
     const index=slots[record.slot]===null?record.slot:slots.indexOf(null)
     if(index>=0)slots[index]=record
   }
-  return `<section class="card"><div class="row"><div class="title">${e(routine.name)}</div>
-    <span class="tag">${completed} / ${count} 次</span></div>
-    ${slots.map((record,index)=>{
+  return slots.map((record,index)=>{
       const attrs=`data-id="${e(id)}" data-log="${e(record?.id)}" data-slot="${index}" data-week="${weekStart()}"`
-      return `<div class="row listrow">
+      return `<div class="card row session">
         <button class="tick" role="checkbox" aria-checked="${!!record?.finished}" aria-label="${e(routine.name)}第${index+1}次" data-action="tick" ${attrs}>${record?.finished?'✓':''}</button>
-        <div style="flex:1;min-width:0">第 ${index+1} 次 <small class="muted" style="word-break:keep-all;overflow-wrap:anywhere">${record?.finished?fullDate(record.date)+' 完成':'待完成'}</small></div>
+        <div class="session-info"><b>${e(routine.name)}</b>${count>1?` <small>第 ${index+1} 次</small>`:''}
+          <div class="sub">${record?.finished?fullDate(record.date)+' 完成':'待完成'}</div></div>
+        ${count>1?`<span class="tag">${completed}/${count}</span>`:''}
         <button class="btn secondary sm" data-action="preview" ${attrs}>查看计划</button></div>`
-    }).join('')}</section>`
+    }).join('')
 }
 function editWeek(){
   const goals=goalsFor(weekStart())
