@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1355bc"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="训练计划"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="arm-180.png"><link rel="icon" href="arm-192.png"><meta name="version" content="2.6.1"><title>每周训练</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1355bc"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="训练计划"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" sizes="180x180" href="arm-180.png"><link rel="icon" href="arm-192.png"><meta name="version" content="2.6.2"><title>每周训练</title><style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-synthesis:none;--glass:blur(12px);
  --bg:#edf4ff;--surface:#fff;--surface-strong:#fff;--surface-2:#eef5ff;--line:#dbe7f8;
  --text:#102954;--muted:#506888;--header1:#113c99;--header2:#087ade;
@@ -13,7 +13,7 @@
 
 *{box-sizing:border-box}html{background-color:var(--bg);min-height:100%}body{min-height:100vh;min-height:100dvh;margin:0;padding-bottom:calc(94px + env(safe-area-inset-bottom));color:var(--text);background:var(--bg)}button,input,select,textarea{font:inherit}button{cursor:pointer;transition:transform .12s ease,box-shadow .16s ease,opacity .16s ease}button:active{transform:scale(.98)}header{color:white;background:#1355bc;box-shadow:inset 0 -1px #104aa5;position:relative}header h1{font-size:24px;margin:4px 0 5px;letter-spacing:.3px}.hero{display:flex;align-items:center;gap:14px;position:relative;z-index:1}.container{max-width:760px;margin:auto;padding:16px 14px 30px}.card{background:var(--surface);backdrop-filter:var(--glass);-webkit-backdrop-filter:var(--glass);border:1px solid var(--line);border-radius:22px;padding:16px;margin-bottom:13px;box-shadow:var(--shadow)}.card.hero-card{padding:18px}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.gap{gap:8px}.stack{display:flex;flex-direction:column;gap:10px}.muted{color:var(--muted)}.small{font-size:12px}.tag{font-size:12px;border-radius:999px;padding:6px 10px;background:var(--tag-bg);color:var(--tag-text);white-space:nowrap;font-weight:650}.warn{color:var(--warn-text);background:var(--warn-bg)}.title{font-weight:780;font-size:17px}.big{font-weight:850;font-size:30px}.sub{font-size:13px;color:var(--muted);line-height:1.65}.btn{border:0;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-strong));color:#fff;padding:12px 16px;font-weight:700;box-shadow:var(--shadow-soft)}.btn.secondary{background:var(--brand-2);color:var(--brand-2-text);box-shadow:none}.btn.danger{background:var(--danger-bg);color:var(--danger-text);box-shadow:none}.btn.sm{padding:8px 11px;font-size:13px;border-radius:12px}.btn:disabled{opacity:.45}input,select,textarea{background:var(--surface-strong);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:11px 12px;width:100%;min-width:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.6)}input[type=checkbox]{width:21px;height:21px;accent-color:var(--brand);flex-shrink:0}input[type=date]{min-width:0}label{font-size:13px;color:var(--muted);display:block;margin:7px 0 5px}.field{flex:1;min-width:0}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.progress{height:10px;background:var(--surface-2);border-radius:999px;overflow:hidden}.progress span{display:block;background:linear-gradient(90deg,var(--progress),var(--brand-strong));height:100%;transition:width .2s}.ex{padding:14px 0;border-bottom:1px solid var(--line)}.ex:last-child{border:0}.done{opacity:.67}.done .exname{text-decoration:line-through}.setline{display:grid;grid-template-columns:28px 1fr 1fr 28px;gap:8px;align-items:center;margin:7px 0}.setline input{padding:9px}.setline span{text-align:center;color:var(--muted);font-size:12px}.tabs{position:fixed;bottom:10px;bottom:max(10px,env(safe-area-inset-bottom,0px));left:10px;right:10px;display:flex;background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:24px;padding:4px;z-index:10;box-shadow:0 10px 28px rgba(0,0,0,.08)}.tabs button{flex:1;background:none;border:0;padding:6px 2px;min-height:52px;line-height:16px;color:var(--tab);font-size:11px;border-radius:18px}.tabs button svg{display:block;margin:0 auto 3px;pointer-events:none}.tabs button.active{color:white;font-weight:800;background:linear-gradient(110deg,var(--brand-strong),var(--brand))}.hide{display:none!important}.overlay{position:fixed;inset:0;background:var(--overlay);z-index:30;display:flex;align-items:flex-end;justify-content:center;padding:10px}.sheet{background:var(--surface-strong);width:100%;max-width:760px;border-radius:24px;max-height:91vh;overflow:auto;padding:18px 16px calc(24px + env(safe-area-inset-bottom));box-shadow:0 20px 40px rgba(0,0,0,.12)}.modalhead{position:sticky;top:-18px;background:var(--surface-strong);z-index:2;padding:6px 0 12px;border-bottom:1px solid var(--line);margin-bottom:9px}.day{padding:14px;border:1px solid var(--line);border-radius:17px;margin-bottom:8px;background:var(--surface-strong)}.today{border-color:var(--brand);background:var(--surface-2)}.pill{padding:6px 10px;border-radius:999px;background:var(--pill-bg);color:var(--pill-text);font-size:12px;font-weight:600}.message{position:fixed;bottom:calc(104px + env(safe-area-inset-bottom));left:14px;right:14px;max-width:700px;margin:auto;padding:12px 15px;background:linear-gradient(135deg,var(--brand),var(--brand-strong));color:#fff;border-radius:14px;z-index:100;display:none;text-align:center;box-shadow:var(--shadow-soft)}.dangertext{color:var(--danger-text)}.textbtn{background:none;border:0;color:var(--brand);font-size:13px;padding:5px}.listrow{padding:12px 0;border-bottom:1px solid var(--line)}.listrow:last-child{border:0}.hint{padding:12px;background:var(--hint-bg);border-radius:14px;font-size:12px;color:var(--hint-text);line-height:1.7}.sectionhead{font-size:15px;font-weight:780;margin:15px 0 10px}.nowrap{white-space:nowrap}.theme-actions .btn{width:100%}.mini-kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.mini-kpi .box{background:var(--surface-strong);border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}.motiv{margin-top:8px}.motivation-line{font-size:13px;opacity:.95}@media(min-width:768px){.tabs{left:50%;right:auto;width:calc(100% - 20px);transform:translateX(-50%);max-width:760px}.overlay{align-items:center}.sheet{max-height:85vh}}
 
-/* V2.6.1 analytics */
+/* V2.6.2 analytics */
 .stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
 .stat-tile{padding:15px;border-radius:17px;background:var(--surface-2);border:1px solid var(--line)}
 .stat-tile .number{font-size:27px;font-weight:850;line-height:1.25;margin:5px 0}
@@ -164,6 +164,7 @@ body:has(.week-compact){padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 .body-compact .chart-legend{line-height:16px;white-space:nowrap;flex-wrap:nowrap;font-size:clamp(10px,2.8vw,12px)}
 @media(max-height:740px){.body-compact .chart-empty{height:144px}}
 .extras-title{font-size:14px;font-weight:700;color:var(--brand-strong);margin:12px 0 7px;padding-top:10px;border-top:1px dashed #b6ceee}.extras-title small{font-weight:400;color:var(--muted);margin-left:6px}.extras .exercise-number:before{content:"可选 " counter(exercise)}.future-plan{background:var(--surface-2);border-radius:12px;padding:10px;margin-top:8px;font-size:14px}.start-choice{display:flex;align-items:center;gap:10px;margin:14px 0}.start-choice input{width:18px;height:18px;accent-color:var(--brand)}
+.goal-row{display:flex;align-items:center;gap:9px;padding:6px 0}.goal-row b{flex:1;min-width:0;overflow-wrap:anywhere}.goal-row span{font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px}.move-goal{display:grid;place-items:center;width:38px;height:36px;border:0;border-radius:11px;background:var(--brand-2);color:var(--brand-strong)}.move-goal:disabled{background:#f6f8fc;color:#bbc8dc;cursor:default}.move-goal svg{pointer-events:none}
 </style></head><body><header><div class="row" style="max-width:732px;margin:auto"><h1>每周训练</h1><div class="tools"><button data-nav="settings" class="settings-link"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M10 2h4l.7 2.7 2.4 1.4 2.7-.7 2 3.5-2 2v2.2l2 2-2 3.5-2.7-.7-2.4 1.4L14 22h-4l-.7-2.7-2.4-1.4-2.7.7-2-3.5 2-2v-2.2l-2-2 2-3.5 2.7.7 2.4-1.4Z"/><circle cx="12" cy="12" r="3.5"/></svg>设置</button></div></div></header><main class="container" id="app"></main><nav class="tabs" id="tabs"></nav><div class="message" id="toast"></div><div id="modal"></div><script>
 'use strict';
 const KEY='eason-weekly-v2'
@@ -284,7 +285,23 @@ function goalsFor(start){
   return db.plans[key] || {}
 }
 function categories(){
-  return [...db.routines,{id:'cardio',name:'有氧'}]
+  const all=new Map([...db.routines,{id:'cardio',name:'有氧'}].map(r=>[r.id,r]))
+  const order=Array.isArray(db.categoryOrder)?db.categoryOrder:[]
+  return [...new Set([...order,...all.keys()])].filter(id=>all.has(id)).map(id=>all.get(id))
+}
+function moveCategory(id,step){
+  const ids=categories().map(r=>r.id),i=ids.indexOf(id),j=i+step
+  if(i<0||j<0||j>=ids.length)return
+  ;[ids[i],ids[j]]=[ids[j],ids[i]]
+  const prev=db.categoryOrder
+  db.categoryOrder=ids
+  try{save()}catch{db.categoryOrder=prev;return alert('排序保存失败，请检查存储空间')}
+  render()
+  document.getElementById('goalRow'+j)?.scrollIntoView?.({block:'nearest'})
+}
+function orderRows(rows){
+  const indexed=new Map(rows.map(row=>[row.id,row]))
+  return categories().map(r=>indexed.get(r.id)).filter(row=>row?.count)
 }
 function summary(start){
   const goals=goalsFor(start)
@@ -505,7 +522,7 @@ function renderToday(){
     <div class="row"><strong class="week-count">${done} / ${planned} 次</strong><div class="sub">本周剩 ${day.remaining} 天（含今天）</div><span class="tag">${status}</span></div></div>
     <div class="progress"><span style="width:${planned?100*done/planned:0}%"></span></div>
     <div class="week-range">本周 ${fullDate(start)} 至 ${fullDate(plusDays(start,6))}</div></div>
-    <div class="sessions">${rows.filter(row=>row.count).map(renderGoal).join('')}</div>
+    <div class="sessions">${orderRows(rows).map(renderGoal).join('')}</div>
     ${planned?'<div class="week-hint">点圆圈确认打卡，撤销需二次确认</div>':''}</div>`
 }
 function renderGoal({id,count,records,completed}){
@@ -642,18 +659,16 @@ const navItems=[
  ['profile','身体','<circle cx="12" cy="7" r="4"/><path d="M4 21a8 7 0 0 1 16 0Z"/>']
 ]
 function render(){document.getElementById('tabs').innerHTML=navItems.map(([id,label,icon])=>`<button class="${tab===id?'active':''}" aria-current="${tab===id?'page':'false'}" data-nav="${id}"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icon}</svg>${label}</button>`).join('');document.getElementById('app').innerHTML=({today:renderToday,week:renderWeek,history:renderHistory,profile:renderProfile,settings:renderSettings})[tab]();}
-function renderWeek(){return `<div class="card"><div class="row"><div class="title">每周训练目标</div><button class="btn secondary sm" data-action="edit-week">调整次数</button></div>
-${categories().map(r=>`<div class="row listrow"><b>${e(r.name)}</b><span>${goalsFor(weekStart())[r.id]||0} 次</span></div>`).join('')}${futurePlans()}</div><div class="card"><div class="row"><div><div class="title">训练模板（可以修改）</div><div class="sub">修改动作、组数、目标次数与建议重量</div></div></div>${db.routines.map(r=>`<div class="listrow"><div class="row"><div><b>${e(r.name)}</b><div class="sub">${e(r.focus)}</div></div><button class="btn secondary sm" data-action="edit-routine" data-id="${e(r.id)}">编辑动作</button></div>${venueSummary(r)}</div>`).join('')}<div class="row" style="margin-top:12px"><button class="btn secondary sm" data-action="edit-cardio">调整有氧目标</button><button class="btn secondary sm" data-action="add-routine">新增模板</button></div>
-  <div class="listrow" style="overflow-wrap:anywhere">
-    <b>有氧 · 每周合计 ${e(goalsFor(weekStart()).cardio||0)} 次</b>
-    ${cardioOptions(db.cardio,db.postCardioMinutes)}
-  </div></div>`}
-
-
-
-
-
-
+function moveButton(r,up,disabled){
+ return `<button class="move-goal" aria-label="${up?'上移':'下移'}${e(r.name)}" data-action="move-${up?'up':'down'}" data-id="${e(r.id)}" ${disabled?'disabled':''}><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="${up?'M12 20V4m-7 7 7-7 7 7':'M12 4v16m-7-7 7 7 7-7'}"/></svg></button>`
+}
+function renderWeek(){
+ const items=categories(), goals=goalsFor(weekStart())
+ return `<div class="card"><div class="row"><div class="title">每周训练目标</div><button class="btn secondary sm" data-action="edit-week">调整次数</button></div>
+ ${items.map((r,i)=>`<div id="goalRow${i}" class="listrow goal-row"><b>${e(r.name)}</b><span>${goals[r.id]||0} 次</span>${moveButton(r,true,i===0)}${moveButton(r,false,i===items.length-1)}</div>`).join('')}${futurePlans()}</div>
+ <div class="card"><div class="row"><div class="title">训练模板</div><button class="btn secondary sm" data-action="add-routine">新增模板</button></div>
+ ${items.map(r=>r.id==='cardio'?`<div class="listrow" style="overflow-wrap:anywhere"><div class="row"><b>有氧 · 每周合计 ${e(goals.cardio||0)} 次</b><button class="btn secondary sm" data-action="edit-cardio">调整有氧目标</button></div>${cardioOptions(db.cardio,db.postCardioMinutes)}</div>`:`<div class="listrow"><div class="row"><div><b>${e(r.name)}</b><div class="sub">${e(r.focus)}</div></div><button class="btn secondary sm" data-action="edit-routine" data-id="${e(r.id)}">编辑动作</button></div>${venueSummary(r)}</div>`).join('')}</div>`
+}
 function calcPRs(){let map=new Map();for(const l of db.logs){if(l.type!=='strength'||!Array.isArray(l.exercises))continue;for(const ex of l.exercises){let name=String(ex.name||'').trim();if(!name)continue;let rows=Array.isArray(ex.actual)?ex.actual:[];for(const set of rows){if(!set.done||set.kg===''||set.kg==null||set.reps===''||set.reps==null)continue;let kg=Number(set.kg),reps=Number(set.reps);if(!Number.isFinite(kg)||kg<0||!Number.isFinite(reps)||reps<=0)continue;let key=name.toLocaleLowerCase('zh-CN'),r=map.get(key)||{name,topKg:null,topReps:null};if(r.topKg===null||kg>r.topKg.kg||(kg===r.topKg.kg&&reps>r.topKg.reps))r.topKg={kg,reps,date:l.date};if(r.topReps===null||reps>r.topReps.reps||(reps===r.topReps.reps&&kg>r.topReps.kg))r.topReps={reps,kg,date:l.date};map.set(key,r)}}}return [...map.values()].sort((a,b)=>a.name.localeCompare(b.name,'zh-CN'))}
 function weightLabel(w){return e(w.date)+(w.time?' '+e(w.time):'')}
 function weightStamp(w){return Date.parse(w.date+'T'+(w.time||'00:00')+':00+08:00')-(w.time?0:1)}
@@ -690,7 +705,7 @@ function openModal(title,body,actions=''){document.getElementById('modal').inner
 function closeModal(){document.getElementById('modal').innerHTML='';modalState=null}
 
 function editCardio(){modalState={kind:'cardio'};openModal('修改有氧计划',`<p class="sub">独立有氧和力量后有氧共用每周次数目标。</p><label>独立有氧时长（分钟）</label><input id="cardioDuration" type="number" min="5" max="180" value="${e(db.cardio.minutes)}"><label>独立有氧方式</label><input id="cardioMethod" value="${e(db.cardio.method)}"><label>力量后有氧（分钟，填 0 关闭）</label><input id="postDuration" type="number" min="0" max="120" value="${e(db.postCardioMinutes)}">`,`<button class="btn" style="width:100%;margin-top:15px" data-action="save-cardio">保存有氧目标</button>`)}
-function editRoutine(id,draft=null){let r=draft||db.routines.find(x=>x.id===id);if(!r)return;modalState={kind:'routine',id,draft};openModal(draft?'新增训练模板':'编辑训练模板',`${draft?templatePicker():''}<div class="grid2"><div><label for="routineName">模板名称</label><input id="routineName" value="${e(r.name)}"></div><div><label for="routineFocus">训练重点</label><input id="routineFocus" value="${e(r.focus)}"></div></div>${venueEditor(r)}`,`<button class="btn" style="width:100%;margin-top:14px" data-action="save-routine">保存全部修改</button>${!draft&&db.routines.length>1?'<button class="btn danger" style="width:100%;margin-top:8px" data-action="delete-routine">删除此模板</button>':''}`)}
+function editRoutine(id,draft=null){let r=draft||db.routines.find(x=>x.id===id);if(!r)return;modalState={kind:'routine',id,draft};openModal(draft?'新增训练模板':'编辑训练模板',`${draft?templatePicker():''}<div class="grid2"><div><label for="routineName">模板名称</label><input id="routineName" value="${e(r.name)}"></div><div><label for="routineFocus">训练重点</label><input id="routineFocus" value="${e(r.focus)}"></div></div>${venueEditor(r)}`,`${!draft&&db.routines.length>1?'<button class="btn danger" style="width:100%;margin-top:8px" data-action="delete-routine">删除此模板</button>':''}`)}
 function exEditRow(x){return `<div class="card ex-editor" data-exid="${e(x.id)}" style="background:#f5f9ff;margin-bottom:8px"><div class="row"><b class="exercise-number"></b><div><button class="textbtn" data-action="ex-up">↑</button><button class="textbtn" data-action="ex-down">↓</button><button class="textbtn dangertext" data-action="ex-remove">删除</button></div></div>${exerciseFields(x)}
 </div>`}
 function exerciseFields(x){return `<input placeholder="动作名称" aria-label="动作名称" data-ex-field="name" value="${e(x.name)}"><div class="grid2"><div><label>组数</label><input data-ex-field="sets" type="number" min="1" max="15" value="${e(x.sets)}"></div><div><label>建议重量 (kg)</label><input data-ex-field="targetKg" type="number" min="0" step="0.5" value="${e(x.targetKg??'')}"></div><div><label>最低次数</label><input data-ex-field="min" type="number" min="1" max="100" value="${e(x.min)}"></div><div><label>最高次数</label><input data-ex-field="max" type="number" min="1" max="100" value="${e(x.max)}"></div></div><input type="hidden" data-ex-field="note" value="${e(x.note||'')}">`}
@@ -737,6 +752,8 @@ function handleAction(action,el){
     case 'confirm-undo':return commitTick(true)
     case 'preview':return previewPlan(el)
     case 'update':return checkUpdate(el)
+    case 'move-up':return moveCategory(el.dataset.id,-1)
+    case 'move-down':return moveCategory(el.dataset.id,1)
     case 'edit-week':return editWeek(el.dataset.start)
     case 'apply-goals':return applyGoals()
     case 'back-goals':return editWeek(modalState.start,modalState.goals)
