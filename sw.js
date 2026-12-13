@@ -1,6 +1,6 @@
 const prefix='weekly-'+self.registration.scope+'-'
-const cacheName=prefix+'2.5.7'
-const files=['index.html','manifest.webmanifest','icon-192.png','icon-512.png']
+const cacheName=prefix+'2.5.8'
+const files=['index.html','manifest.webmanifest','arm-180.png','arm-192.png','arm-512.png']
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(files.map(file=>new Request(file,{cache:'reload'})))).then(()=>self.skipWaiting()))
 })
